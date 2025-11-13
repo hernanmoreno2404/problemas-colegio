@@ -1,0 +1,146 @@
+/* General */
+body {
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(to right, #ffecd2, #fcb69f);
+  margin: 0;
+  padding: 0;
+  transition: background 0.5s;
+}
+header {
+  background: linear-gradient(to right, #ff7e5f, #feb47b);
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+header h1 {
+  margin: 0;
+  font-size: 2em;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin: 20px 0;
+}
+nav button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 12px;
+  background: #ff7e5f;
+  color: white;
+  cursor: pointer;
+  font-size: 1em;
+  transition: 0.3s;
+}
+nav button:hover {
+  background: #feb47b;
+  transform: scale(1.05);
+}
+section {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #ff7e5f;
+}
+
+/* Forms */
+.form-card input, .form-card textarea, .form-card select {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  transition: 0.3s;
+}
+.form-card input:focus, .form-card textarea:focus, .form-card select:focus {
+  border-color: #ff7e5f;
+  outline: none;
+  box-shadow: 0 0 8px rgba(255,126,95,0.4);
+}
+.form-card button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: center;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 12px;
+  background: #ff7e5f;
+  color: white;
+  cursor: pointer;
+  font-size: 1em;
+  transition: 0.3s;
+}
+.form-card button:hover {
+  background: #feb47b;
+  transform: scale(1.05);
+}
+
+/* Comments grid */
+.comments-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+}
+.comment {
+  background: #fff0f0;
+  border-left: 6px solid #ff7e5f;
+  padding: 15px;
+  border-radius: 12px;
+  position: relative;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.comment:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+.comment span {
+  font-size: 0.8em;
+  color: #555;
+}
+.comment strong {
+  font-size: 1.1em;
+  color: #ff7e5f;
+}
+
+/* Admin controls */
+.admin-controls {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+.approve {
+  background-color: #17a2b8;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  padding: 5px 10px;
+}
+.approve:hover {
+  background-color: #138496;
+}
+.delete {
+  background-color: #dc3545;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  padding: 5px 10px;
+}
+.delete:hover {
+  background-color: #c82333;
+}
+
+

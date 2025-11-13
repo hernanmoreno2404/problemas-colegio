@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Problemas del Colegio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <h1><i class="fas fa-school"></i> Problemas del Colegio</h1>
+    <p>Quejas, sugerencias y mejoras para nuestra comunidad escolar</p>
+  </header>
+
+  <nav>
+    <button onclick="showSection('commentsSection')"><i class="fas fa-comments"></i> Comentarios</button>
+    <button onclick="showSection('surveySection')"><i class="fas fa-poll"></i> Encuesta</button>
+    <button onclick="showSection('contactSection')"><i class="fas fa-envelope"></i> Contacto</button>
+    <button onclick="adminLogin()"><i class="fas fa-user-shield"></i> Modo Administrador</button>
+  </nav>
+
+  <!-- Comentarios -->
+  <section id="commentsSection">
+    <h2>Comentarios</h2>
+    <form id="commentForm" class="form-card">
+      <input type="text" id="name" placeholder="Tu nombre" required>
+      <select id="type" required>
+        <option value="">Tipo</option>
+        <option value="Queja">Queja</option>
+        <option value="Sugerencia">Sugerencia</option>
+        <option value="Mejora">Mejora</option>
+      </select>
+      <textarea id="comment" rows="4" placeholder="Escribe tu comentario..." required></textarea>
+      <button type="submit"><i class="fas fa-paper-plane"></i> Enviar</button>
+    </form>
+    <div id="commentsList" class="comments-grid"></div>
+  </section>
+
+  <!-- Encuesta -->
+  <section id="surveySection" style="display:none;">
+    <h2>Encuesta</h2>
+    <form id="surveyForm" class="form-card">
+      <label>¿Qué tan satisfecho estás con la escuela?</label>
+      <select id="satisfaction" required>
+        <option value="">Selecciona</option>
+        <option value="Muy satisfecho">Muy satisfecho</option>
+        <option value="Satisfecho">Satisfecho</option>
+        <option value="Neutral">Neutral</option>
+        <option value="Insatisfecho">Insatisfecho</option>
+        <option value="Muy insatisfecho">Muy insatisfecho</option>
+      </select>
+      <button type="submit"><i class="fas fa-check"></i> Enviar encuesta</button>
+    </form>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contactSection" style="display:none;">
+    <h2>Contacto</h2>
+    <form id="contactForm" class="form-card">
+      <input type="text" id="contactName" placeholder="Tu nombre" required>
+      <input type="email" id="contactEmail" placeholder="Tu correo" required>
+      <textarea id="contactMessage" rows="4" placeholder="Mensaje" required></textarea>
+      <button type="submit"><i class="fas fa-paper-plane"></i> Enviar mensaje</button>
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
